@@ -5348,8 +5348,37 @@
   checked: 2026-10-16
   searched:
   - search GitHub, Nexus, ModDB and Steam via web search, 2026-10-16
-- game: Alan Wake 2 and Control
+- game: Alan Wake 2
   year: 2023
+  engine: Northlight
+  project: Alan Wake 2 Co-op
+  url: https://github.com/Ahmed-Ashraf0ux/alan-wake-2-coop
+  other_urls:
+  - https://github.com/praydog/alan-wake-2-mod-loader
+  - https://github.com/Havens-Night/AW2-Modding-Documentation
+  kind: mod
+  status: playable
+  coop_scope:
+    players_visible: true
+    story: true
+    enemies: true
+    world_state: true
+    items: shared-and-per-player
+  players: '2-4'
+  networking: steam-relay
+  open_source: true
+  last_activity: '2026-12'
+  qa: automated
+  notes: Online campaign co-op mod for Build 2026.2.3.0 via XInput1_4.dll proxy, hot-reloadable Luau/ECS core,
+    and Steam Spacewar (AppID 480) relay. Syncs 3D partner avatars (Saga + Saga / Alan + Alan with outfits), Mind
+    Place isolation, GlobalFact/EntityFact story state, Taken/boss combat, and Second Wind revives. Verified
+    locally and across Hyper-V VM on Steam; full human campaign playthrough not yet completed. Write-up in games/alan-wake-2.
+  sources:
+  - https://github.com/Ahmed-Ashraf0ux/alan-wake-2-coop
+  checked: '2026-12-01'
+  made_with_coop_anything: true
+- game: Control
+  year: 2019
   engine: Northlight
   project: (none found)
   url: ''
@@ -5366,13 +5395,9 @@
   open_source: unknown
   last_activity: unknown
   qa: none
-  notes: Alan Wake 2 has a mod loader and modding docs on GitHub but no multiplayer mod; I found nothing for Control.
-    Remedy's FBC Firebreak is an official co-op game in the Control universe. Reddit could not be searched with
-    my tool.
+  notes: Nothing found for Control; Remedy's FBC Firebreak is an official co-op game in the Control universe.
   sources:
-  - https://github.com/praydog/alan-wake-2-mod-loader
-  - https://github.com/Havens-Night/AW2-Modding-Documentation
-  - https://www.nexusmods.com/games/alanwake2/mods
+  - https://www.nexusmods.com/games/control/mods
   checked: 2026-10-16
   searched:
   - search GitHub, Nexus, ModDB and Steam via web search, 2026-10-16
